@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Atnacia Ermias — journalist, communication professional and digital marketer. Portfolio, services and digital learning.">
+  <meta name="theme-color" content="#10243a">
+  <title>Atnacia Ermias | Journalism, Communication & Digital Marketing</title>
+  <style>
+    :root{--ink:#14283d;--muted:#617184;--blue:#167c91;--mint:#dff3ef;--paper:#f7f8f6;--white:#fff;--line:#e5e9e8;--gold:#e5b96c}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:800;letter-spacing:-.04em;font-size:1.15rem}.brand span{color:var(--blue)}
+    .navlinks{display:flex;gap:22px;align-items:center;font-size:.9rem;color:#435469}.navlinks a:hover{color:var(--blue)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--ink);color:white;padding:11px 18px;border-radius:6px;font-weight:700;font-size:.9rem}
+    .menu{display:none;background:none;border:0;font-size:1.5rem;color:var(--ink)}
+    .hero{padding:92px 0 84px;background:radial-gradient(circle at 85% 20%,#d9eeeb 0,transparent 30%),linear-gradient(120deg,#f7f8f6,#eef4f3)}
+    .hero-grid{display:grid;grid-template-columns:1.4fr .8fr;gap:70px;align-items:center}.eyebrow{color:var(--blue);font-size:.78rem;text-transform:uppercase;letter-spacing:.16em;font-weight:800}
+    h1{font-size:clamp(2.7rem,6vw,5rem);line-height:1.04;letter-spacing:-.055em;margin:18px 0 22px;max-width:750px}
+    .hero p{font-size:1.1rem;color:#536579;max-width:650px;margin:0 0 30px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn.secondary{background:transparent;color:var(--ink);border:1px solid #bdc9cc}
+    .hero-note{border-left:3px solid var(--gold);padding:18px 0 18px 22px;color:#536579;font-size:.95rem}.hero-note strong{display:block;color:var(--ink);font-size:1.1rem;margin-bottom:6px}
+    section{padding:78px 0}.section-head{max-width:650px;margin-bottom:34px}.section-head h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.045em;line-height:1.1;margin:10px 0 14px}.section-head p{color:var(--muted);margin:0}
+    .about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}.stat-panel{background:var(--ink);color:#fff;border-radius:10px;padding:30px}.stat-panel .number{font-size:2.8rem;line-height:1;font-weight:800;color:#9cdbd2}.stat-panel p{color:#d3dde4;margin:10px 0 0}.about-copy p{color:#536579;margin-top:0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:#fff;border:1px solid var(--line);border-radius:9px;padding:25px;min-height:190px}.card .index{font-size:.76rem;color:var(--blue);font-weight:800;letter-spacing:.1em}.card h3{margin:14px 0 8px;font-size:1.15rem}.card p{color:var(--muted);font-size:.94rem;margin:0}
+    .experience{display:grid;grid-template-columns:1fr 1fr;gap:16px}.experience article{background:#fff;border:1px solid var(--line);border-radius:8px;padding:22px}.experience h3{margin:0 0 5px;font-size:1.05rem}.experience .role{color:var(--blue);font-weight:700;font-size:.9rem}.experience p{margin:9px 0 0;color:var(--muted);font-size:.92rem}
+    .education{background:var(--mint)}.edu-card{background:#fff;border-radius:9px;padding:28px;max-width:780px}.edu-card h3{margin:0 0 4px}.edu-card p{margin:4px 0;color:var(--muted)}
+    .academy{background:#10243a;color:#fff}.academy .section-head p{color:#c4d0d9}.academy-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}.academy-panel{border:1px solid #526476;border-radius:10px;padding:28px;background:#1a334c}.academy-panel h3{margin-top:0}.academy-panel ul{padding-left:20px;color:#d3dde4}.academy .btn{background:#9cdbd2;color:#10243a}.academy .btn.secondary{color:#fff;border-color:#718395;background:transparent}
+    .recognition{display:flex;flex-wrap:wrap;gap:12px}.recognition span{background:#fff;border:1px solid var(--line);padding:10px 14px;border-radius:5px;color:#506276;font-size:.9rem}
+    .contact{background:#eaf0ef}.contact-inner{display:flex;justify-content:space-between;gap:40px;align-items:center}.contact-inner h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.04em;margin:8px 0}.contact-inner p{color:var(--muted);max-width:580px;margin:0}
+    footer{background:#0c1c2b;color:#c5d0d8;padding:24px 0;font-size:.85rem}.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    @media(max-width:800px){.hero-grid,.about-grid,.academy-grid{grid-template-columns:1fr;gap:32px}.cards{grid-template-columns:1fr 1fr}.hero{padding:68px 0}.navlinks{display:none;position:absolute;top:72px;left:0;right:0;background:#fff;padding:20px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.menu{display:block}.nav-cta{display:none}.contact-inner{align-items:flex-start;flex-direction:column}}
+    @media(max-width:560px){.wrap{width:min(100% - 30px,1120px)}section{padding:58px 0}.cards,.experience{grid-template-columns:1fr}.hero-grid{gap:25px}.hero-note{margin-top:4px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav aria-label="Main navigation">
+      <a class="brand" href="#home">ATNACIA<span>.</span></a>
+      <button class="menu" id="menuButton" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="navlinks" id="navLinks">
+        <a href="#about">About</a><a href="#experience">Experience</a><a href="#services">Services</a><a href="#academy">Digital Academy</a><a href="#contact">Contact</a>
+      </div>
+      <a class="nav-cta" href="#contact">Let's connect</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Journalism · Communication · Digital Marketing</div>
+        <h1>Stories with purpose. Communication with impact.</h1>
+        <p>I'm Atnacia Ermias, a journalist and communication professional working across digital media, content creation, audience engagement and storytelling.</p>
+        <div class="actions"><a class="btn" href="#about">Explore my profile</a><a class="btn secondary" href="#services">What I do</a></div>
+      </div>
+      <aside class="hero-note"><strong>Ideas into meaningful stories.</strong>Bringing together research, creativity and digital communication to inform audiences, build engagement and make ideas easier to understand.</aside>
+    </div>
+  </section>
+  <section id="about">
+    <div class="wrap about-grid">
+      <div class="stat-panel"><div class="eyebrow" style="color:#9cdbd2">My approach</div><div class="number">01</div><p>Listen carefully. Think strategically. Communicate clearly.</p></div>
+      <div class="about-copy"><div class="eyebrow">About me</div><div class="section-head"><h2>Communication shaped by curiosity and purpose.</h2></div>
+        <p>I am a University of Gondar graduate in Journalism and Communication with interests and experience in media, digital storytelling, social media management and communication support.</p>
+        <p>My work brings together journalistic research, creative ideas and audience-focused digital communication. I value accuracy, thoughtful storytelling and content that connects with people.</p>
+      </div>
+    </div>
+  </section>
+  <section id="experience" style="background:#fff">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Professional journey</div><h2>Experience & involvement</h2><p>Selected roles and media experience across communication, content and digital platforms.</p></div>
+      <div class="experience">
+        <article><h3>Habitat for Humanity Ethiopia</h3><div class="role">Communication Intern</div><p>Supporting communication work within a housing and human-settlements organization.</p></article>
+        <article><h3>Youth Ethiopia</h3><div class="role">Social Media Manager</div><p>Supporting social media scheduling, content coordination and audience engagement.</p></article>
+        <article><h3>ETHIOBUZZ</h3><div class="role">Co-founder · Social Media Manager · Content Creator</div><p>Contributed to a digital platform focused on Ethiopian entertainment, public figures, interviews, places and history.</p></article>
+        <article><h3>University of Gondar Community Radio FM 92.1</h3><div class="role">Presenter / Programme Participant</div><p>Participated in student-focused radio programming, with experience in presenting, research, interviews and reporting.</p></article>
+        <article><h3>Zema Ethiopia</h3><div class="role">Media Contributor</div><p>Contributed for three months while studying at the University of Gondar.</p></article>
+        <article><h3>ETHIO International Technologies</h3><div class="role">Past three-month involvement</div><p>Recognized in a Letter of Appreciation for contributions as Team Leader, Author and Digital Marketer.</p></article>
+      </div>
+    </div>
+  </section>
+  <section class="education" id="education">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Academic background</div><h2>Education & recognition</h2></div>
+      <div class="edu-card"><h3>B.A. in Journalism and Communication</h3><p>University of Gondar</p><p><strong>CGPA:</strong> 3.65 / 4.00 · <strong>Department rank:</strong> Third</p><p>Successfully passed the National Exit Examination.</p></div>
+      <div style="height:22px"></div>
+      <div class="recognition"><span>Departmental third-rank achievement recognition</span><span>University recommendation</span><span>Letter of Appreciation — ETHIO International Technologies</span></div>
+    </div>
+  </section>
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">How I can contribute</div><h2>Professional services</h2><p>Communication and digital support designed to help people and organizations share their work clearly and effectively.</p></div>
+      <div class="cards">
+        <article class="card"><div class="index">01 / STRATEGY</div><h3>Communication support</h3><p>Communication planning, message development and audience-focused content support.</p></article>
+        <article class="card"><div class="index">02 / DIGITAL</div><h3>Social media management</h3><p>Content planning, scheduling, platform coordination and audience engagement.</p></article>
+        <article class="card"><div class="index">03 / STORYTELLING</div><h3>Content creation & writing</h3><p>Research-led writing, interviews, profiles and digital storytelling.</p></article>
+        <article class="card"><div class="index">04 / MEDIA</div><h3>Video & creative content</h3><p>Support with short-form video concepts, narration and digital content production.</p></article>
+        <article class="card"><div class="index">05 / CAREER</div><h3>CV & profile support</h3><p>Clear, professional presentation of skills, education and experience.</p></article>
+        <article class="card"><div class="index">06 / LEARNING</div><h3>Digital skills learning</h3><p>Practical learning resources for communication, media and digital work.</p></article>
+      </div>
+    </div>
+  </section>
+  <section class="academy" id="academy">
+    <div class="wrap academy-grid">
+      <div><div class="eyebrow" style="color:#9cdbd2">Learn · Build · Grow</div><div class="section-head"><h2>Digital Academy</h2><p>A learning space planned to make practical digital and career skills more accessible, with guided courses and resources for young people and emerging professionals.</p></div><div class="actions"><a class="btn" href="#contact">Ask about upcoming courses</a></div></div>
+      <div class="academy-panel"><h3>Learning areas</h3><ul><li>Journalism and digital storytelling</li><li>Social media and content creation</li><li>Freelancing and digital work skills</li><li>CV preparation and professional profiles</li></ul><p style="color:#c4d0d9;font-size:.88rem">Course registration and secure payment verification will be added in a later stage. No payment is collected on this page.</p></div>
+    </div>
+  </section>
+  <section id="youth">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Beyond the profile</div><h2>Youth empowerment through digital knowledge</h2><p>I am interested in using media and digital platforms to share useful knowledge, encourage creativity and support young people as they explore opportunities in communication and the digital space.</p></div>
+    </div>
+  </section>
+  <section class="contact" id="contact">
+    <div class="wrap contact-inner"><div><div class="eyebrow">Start a conversation</div><h2>Let's create something meaningful.</h2><p>For communication projects, content collaboration, digital services or learning opportunities, get in touch.</p></div><a class="btn" href="mailto:">Contact me</a></div>
+  </section>
+</main>
+<footer><div class="wrap footer-inner"><span>© <span id="year"></span> Atnacia Ermias. All rights reserved.</span><span>Journalism · Communication · Digital Marketing</span></div></footer>
+<script>
+  const menuButton=document.getElementById('menuButton');
+  const navLinks=document.getElementById('navLinks');
+  menuButton.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuButton.setAttribute('aria-expanded',String(open));});
+  navLinks.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{navLinks.classList.remove('open');menuButton.setAttribute('aria-expanded','false');}));
+  document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
