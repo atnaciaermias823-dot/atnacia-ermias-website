@@ -18,7 +18,7 @@
     .hero-grid{display:grid;grid-template-columns:1.4fr .8fr;gap:70px;align-items:center}.eyebrow{color:var(--blue);font-size:.78rem;text-transform:uppercase;letter-spacing:.16em;font-weight:800}
     h1{font-size:clamp(2.7rem,6vw,5rem);line-height:1.04;letter-spacing:-.055em;margin:18px 0 22px;max-width:750px}
     .hero p{font-size:1.1rem;color:#536579;max-width:650px;margin:0 0 30px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn.secondary{background:transparent;color:var(--ink);border:1px solid #bdc9cc}
-    .hero-note{border-left:3px solid var(--gold);padding:18px 0 18px 22px;color:#536579;font-size:.95rem}.hero-note strong{display:block;color:var(--ink);font-size:1.1rem;margin-bottom:6px}
+    .hero-note{border-left:3px solid var(--gold);padding:18px 0 18px 22px;color:#536579;font-size:.95rem}.hero-note strong{display:block;color:var(--ink);font-size:1.1rem;margin-bottom:6px}.hero-photo{width:100%;max-width:390px;aspect-ratio:4/5;object-fit:cover;object-position:center 24%;display:block;margin-left:auto;border-radius:12px;border:8px solid rgba(255,255,255,.8);box-shadow:0 22px 55px rgba(20,40,61,.14)}
     section{padding:78px 0}.section-head{max-width:650px;margin-bottom:34px}.section-head h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.045em;line-height:1.1;margin:10px 0 14px}.section-head p{color:var(--muted);margin:0}
     .about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}.stat-panel{background:var(--ink);color:#fff;border-radius:10px;padding:30px}.stat-panel .number{font-size:2.8rem;line-height:1;font-weight:800;color:#9cdbd2}.stat-panel p{color:#d3dde4;margin:10px 0 0}.about-copy p{color:#536579;margin-top:0}
     .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:#fff;border:1px solid var(--line);border-radius:9px;padding:25px;min-height:190px}.card .index{font-size:.76rem;color:var(--blue);font-weight:800;letter-spacing:.1em}.card h3{margin:14px 0 8px;font-size:1.15rem}.card p{color:var(--muted);font-size:.94rem;margin:0}
@@ -28,7 +28,7 @@
     .recognition{display:flex;flex-wrap:wrap;gap:12px}.recognition span{background:#fff;border:1px solid var(--line);padding:10px 14px;border-radius:5px;color:#506276;font-size:.9rem}
     .contact{background:#eaf0ef}.contact-inner{display:flex;justify-content:space-between;gap:40px;align-items:center}.contact-inner h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.04em;margin:8px 0}.contact-inner p{color:var(--muted);max-width:580px;margin:0}
     footer{background:#0c1c2b;color:#c5d0d8;padding:24px 0;font-size:.85rem}.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-    @media(max-width:800px){.hero-grid,.about-grid,.academy-grid{grid-template-columns:1fr;gap:32px}.cards{grid-template-columns:1fr 1fr}.hero{padding:68px 0}.navlinks{display:none;position:absolute;top:72px;left:0;right:0;background:#fff;padding:20px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.menu{display:block}.nav-cta{display:none}.contact-inner{align-items:flex-start;flex-direction:column}}
+    @media(max-width:800px){.hero-grid,.about-grid,.academy-grid{grid-template-columns:1fr;gap:32px}.hero-photo{max-width:340px;margin:0 auto}.cards{grid-template-columns:1fr 1fr}.hero{padding:68px 0}.navlinks{display:none;position:absolute;top:72px;left:0;right:0;background:#fff;padding:20px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.menu{display:block}.nav-cta{display:none}.contact-inner{align-items:flex-start;flex-direction:column}}
     @media(max-width:560px){.wrap{width:min(100% - 30px,1120px)}section{padding:58px 0}.cards,.experience{grid-template-columns:1fr}.hero-grid{gap:25px}.hero-note{margin-top:4px}}
   </style>
 </head>
@@ -54,7 +54,7 @@
         <p>I'm Atnacia Ermias, a journalist and communication professional working across digital media, content creation, audience engagement and storytelling.</p>
         <div class="actions"><a class="btn" href="#about">Explore my profile</a><a class="btn secondary" href="#services">What I do</a></div>
       </div>
-      <aside class="hero-note"><strong>Ideas into meaningful stories.</strong>Bringing together research, creativity and digital communication to inform audiences, build engagement and make ideas easier to understand.</aside>
+      <div><img class="hero-photo" src="profile.png" alt="Portrait of Atnacia Ermias"></div>
     </div>
   </section>
   <section id="about">
